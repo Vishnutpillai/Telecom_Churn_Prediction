@@ -183,7 +183,7 @@ streamlit run app.py
 
 ---
  ## 🌐 Live Demo
-[Click Here to Use App]()
+[Click Here to Use App](https://telecom-churn-prediction-2026.streamlit.app/)
 
 ---
 
